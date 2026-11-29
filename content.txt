@@ -1,7 +1,7 @@
 // Arkitigrinya content.txt. Lisää rivejä, tallenna, ja sovellus päivittyy.
 // Sanalistat: ## Ryhmä | Listan nimi, sitten rivit: foneettinen | ge'ez (voi olla tyhjä) | suomeksi
 // Lauseet: #SENTENCES, sitten rivit: tigrinya foneettisesti | suomeksi
-// Luetun ja kuullun tekstit: #READING Otsikko tai #LISTENING Otsikko, teksti riveillä, kysymykset muodossa: ? kysymys | vastaus
+// Luetun ja kuullun tekstit: #READING Otsikko tai #LISTENING Otsikko (valinnainen handout-tunniste, esim. #READING Otsikko | H3; muuten handout arvioidaan sanoista), teksti riveillä, kysymykset muodossa: ? kysymys | vastaus
 // Keskustelut: #CONVERSATION Otsikko | H3 (H3 = mistä handoutista, valinnainen), sitten rivit: A: tigrinya | suomeksi ja B: tigrinya | suomeksi (vuorotellen, vähintään kaksi riviä)
 // Fidel: #FIDEL Nimi | lähde, sitten rivi ge'ez-kirjaimista (7 kpl, välilyönnillä), rivi foneettisista (7 kpl), ja rivit: word: ge'ez | foneettinen | suomeksi
 // Rivit jotka alkavat // ovat kommentteja.

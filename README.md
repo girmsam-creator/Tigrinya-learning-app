@@ -67,3 +67,7 @@ The vocabulary and phrases are based on Handouts 1 to 8 and the Class 4 conversa
 Made by Samuel Girmay, university teacher at Aalto University, as a personal learning project.
 
 Mistakes in the Tigrinya are possible. Please report them (see SUPPORT.md) so they can be corrected.
+
+## Filter in every tab
+
+Every practice tab (Kortit, Visa, Lauseet, Lue, Kuule, Puhu, Koe) has a collapsible Suodatin bar at the top. Choose one or more handouts (Handout 1 to 8, Class 4, your own additions) and, where it makes sense, the type (words, sentences). The choice is shared and remembered across tabs, including the Koe exam. Reading and listening texts are placed under the handout whose vocabulary they need, or you can tag them yourself: `#READING Title | H3`.
