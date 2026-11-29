@@ -533,6 +533,54 @@ Kindey ametki / ametka? |  | Minkä ikäinen olet?
 Kindey me'alti alewa ab semun? |  | Montako päivää viikossa on?
 Kindey enqoqho gerki / gerka? |  | Montako munaa käytit?
 
+## Valmiit lauseet: Handout 8 | Tervehdykset ja esittäytyminen
+Kemey alekha / alekhi? | ከመይ ኣለኻ? / ከመይ ኣለኺ? | Mitä kuuluu? (miehelle / naiselle)
+Dehan alekhu. | ደሓን ኣለኹ። | Ei hassummin.
+Tsubuq, yeqenyeley. Niskhakhe / Niskhikhe? | ጽቡቕ፣ የቐንየለይ። ንስኻኸ? / ንስኺኸ? | Oikein hyvin, kiitos. Entä sinä? (miehelle / naiselle)
+Men shimka / shimki? | መን ሽምካ? / መን ሽምኪ? | Mikä sinun nimesi on?
+Weddi ayenay kebabi ikha? / Gwal ayenay kebabi ikhi? | ወዲ ኣየናይ ከባቢ ኢኻ? / ጓል ኣየናይ ከባቢ ኢኺ? | Miltä alueelta olet? (pojalle tai miehelle / tytölle tai naiselle)
+Adrasha-kha / Adrasha-khi abey iyu? | ኣድራሻኻ ኣበይ እዩ? / ኣድራሻኺ ኣበይ እዩ? | Mikä osoitteesi on?
+Qutsri silkikha / silkikhi kindey iyu? | ቁጽሪ ስልክኻ ክንደይ እዩ? / ቁጽሪ ስልክኺ ክንደይ እዩ? | Mikä puhelinnumerosi on?
+Me'as tewelidka / tewelidki? | መዓስ ተወሊድካ? / መዓስ ተወሊድኪ? | Milloin synnyit?
+Zeyginetka / Zeyginetki entay iyu? | ዜግነትካ እንታይ እዩ? / ዜግነትኪ እንታይ እዩ? | Mikä kansalaisuutesi on?
+Abey tewelidka / tewelidki? | ኣበይ ተወሊድካ? / ኣበይ ተወሊድኪ? | Missä synnyit?
+Abey tinebir / tinebri? | ኣበይ ትነብር? / ኣበይ ትነብሪ? | Missä asut?
+Abey tiqimet / tiqimeti? | ኣበይ ትቕመጥ? / ኣበይ ትቕመጢ? | Missä oleskelet?
+Kabey metsi'kha / metsi'khi? | ካበይ መጺኻ? / ካበይ መጺኺ? | Mistä olet tulossa?
+Tsubuq milalay. | ጽቡቕ ምላላይ። | Hauska tavata.
+
+## Valmiit lauseet: Handout 8 | Arkipäivän ilmaisut
+Inglizinya tizareb / tizarebi do? | እንግሊዝኛ ትዛረብ ዶ? / እንግሊዝኛ ትዛረቢ ዶ? | Puhutko englantia?
+Aytered'anin. | ኣይተረድኣንን። | En ymmärrä.
+Si'li kiwesid yikhe'il do? | ስእሊ ክወስድ ይኽእል ዶ? | Saanko ottaa kuvasi?
+Mennenet aleka / aleki do? | መንነት ኣለካ ዶ? / መንነት ኣለኪ ዶ? | Onko sinulla henkilökortti?
+Teredi'uka / Teredi'uki? | ተረዲኡካ? / ተረዲኡኪ? | Ymmärrätkö?
+Yiqreta! | ይቕሬታ! | Anteeksi!
+Aytihazeley / Aytihazley. | ኣይትሓዘለይ። / ኣይትሓዝለይ። | Olen pahoillani. (miehelle / naiselle)
+Yeqenyeley. | የቐንየለይ። | Kiitos.
+Genzebka / Genzebki. | ገንዘብካ። / ገንዘብኪ። | Ole hyvä. (vastaus kiitokseen)
+Dehan do hadirkum? | ደሓን ዶ ሓዲርኩም? | Hyvää huomenta. (ryhmälle)
+Brukh mishet. | ብሩኽ ምሸት። | Hyvää iltaa.
+Luwam leyti. | ልዋም ለይቲ። | Hyvää yötä.
+Dehan kunu. | ደሓን ኩኑ። | Hyvästi. (ryhmälle)
+Tsubuq 'idil! | ጽቡቕ ዕድል! | Onnea!
+
+## Valmiit lauseet: Handout 8 | Perhe ja vierailu
+Abokha / Abokhi men yibhal? | ኣቦኻ መን ይብሃል? / ኣቦኺ መን ይብሃል? | Mikä isäsi nimi on?
+Adekha / Adekhi men tibhal? | ኣደኻ መን ትብሃል? / ኣደኺ መን ትብሃል? | Mikä äitisi nimi on?
+Wedikha / Wedikhi men yibhal? | ወድኻ መን ይብሃል? / ወድኺ መን ይብሃል? | Mikä poikasi nimi on?
+Gwalka / Gwalki men tibhal? | ጓልካ መን ትብሃል? / ጓልኪ መን ትብሃል? | Mikä tyttäresi nimi on?
+Selam kibleka / kibleki do? | ሰላም ክብለካ ዶ? / ሰላም ክብለኪ ዶ? | Saanko tervehtiä sinua?
+Kihigez do? | ክሕግዝ ዶ? | Voinko auttaa?
+Temikha alekha / Temikhi alekhi? | ጠሚኻ ኣለኻ? / ጠሚኺ ኣለኺ? | Onko sinulla nälkä?
+Tsemi'ka alekha / Tsemi'ki alekhi? | ጸሚእካ ኣለኻ? / ጸሚእኪ ኣለኺ? | Onko sinulla jano?
+Shiqaq abey iyu? | ሽቓቕ ኣበይ እዩ? | Missä vessa on?
+Inho! | እንሆ! | Tässä se on!
+Zedliyeka / Zedliyeki neger alo diyu? | ዘድልየካ ነገር ኣሎ ድዩ? / ዘድልየኪ ነገር ኣሎ ድዩ? | Tarvitsetko jotain?
+Ki'atu do? | ክኣቱ ዶ? | Saanko tulla sisään?
+Ito / Itewi. | እቶ። / እተዊ። | Tule sisään. (miehelle / naiselle)
+Kof bel / beli. | ኮፍ በል። / ኮፍ በሊ። | Istu alas. (miehelle / naiselle)
+
 ## Handout 2: Fidel | Fidel-esimerkkisanat
 Hager | ሃገር | maa
 Harur | ሃሩር | kuuma
@@ -808,6 +856,49 @@ Kemey amsiki / amsika? | Hyvää iltaa! | H7
 Kindey ametki / ametka? | Minkä ikäinen olet? | H7
 Kindey me'alti alewa ab semun? | Montako päivää viikossa on? | H7
 Kindey enqoqho gerki / gerka? | Montako munaa käytit? | H7
+
+Kemey alekha / alekhi? | Mitä kuuluu? (miehelle / naiselle) | H8
+Dehan alekhu. | Ei hassummin. | H8
+Tsubuq, yeqenyeley. Niskhakhe / Niskhikhe? | Oikein hyvin, kiitos. Entä sinä? (miehelle / naiselle) | H8
+Men shimka / shimki? | Mikä sinun nimesi on? | H8
+Weddi ayenay kebabi ikha? / Gwal ayenay kebabi ikhi? | Miltä alueelta olet? (pojalle tai miehelle / tytölle tai naiselle) | H8
+Adrasha-kha / Adrasha-khi abey iyu? | Mikä osoitteesi on? | H8
+Qutsri silkikha / silkikhi kindey iyu? | Mikä puhelinnumerosi on? | H8
+Me'as tewelidka / tewelidki? | Milloin synnyit? | H8
+Zeyginetka / Zeyginetki entay iyu? | Mikä kansalaisuutesi on? | H8
+Abey tewelidka / tewelidki? | Missä synnyit? | H8
+Abey tinebir / tinebri? | Missä asut? | H8
+Abey tiqimet / tiqimeti? | Missä oleskelet? | H8
+Kabey metsi'kha / metsi'khi? | Mistä olet tulossa? | H8
+Tsubuq milalay. | Hauska tavata. | H8
+Inglizinya tizareb / tizarebi do? | Puhutko englantia? | H8
+Aytered'anin. | En ymmärrä. | H8
+Si'li kiwesid yikhe'il do? | Saanko ottaa kuvasi? | H8
+Mennenet aleka / aleki do? | Onko sinulla henkilökortti? | H8
+Teredi'uka / Teredi'uki? | Ymmärrätkö? | H8
+Yiqreta! | Anteeksi! | H8
+Aytihazeley / Aytihazley. | Olen pahoillani. (miehelle / naiselle) | H8
+Yeqenyeley. | Kiitos. | H8
+Genzebka / Genzebki. | Ole hyvä. (vastaus kiitokseen) | H8
+Dehan do hadirkum? | Hyvää huomenta. (ryhmälle) | H8
+Brukh mishet. | Hyvää iltaa. | H8
+Luwam leyti. | Hyvää yötä. | H8
+Dehan kunu. | Hyvästi. (ryhmälle) | H8
+Tsubuq 'idil! | Onnea! | H8
+Abokha / Abokhi men yibhal? | Mikä isäsi nimi on? | H8
+Adekha / Adekhi men tibhal? | Mikä äitisi nimi on? | H8
+Wedikha / Wedikhi men yibhal? | Mikä poikasi nimi on? | H8
+Gwalka / Gwalki men tibhal? | Mikä tyttäresi nimi on? | H8
+Selam kibleka / kibleki do? | Saanko tervehtiä sinua? | H8
+Kihigez do? | Voinko auttaa? | H8
+Temikha alekha / Temikhi alekhi? | Onko sinulla nälkä? | H8
+Tsemi'ka alekha / Tsemi'ki alekhi? | Onko sinulla jano? | H8
+Shiqaq abey iyu? | Missä vessa on? | H8
+Inho! | Tässä se on! | H8
+Zedliyeka / Zedliyeki neger alo diyu? | Tarvitsetko jotain? | H8
+Ki'atu do? | Saanko tulla sisään? | H8
+Ito / Itewi. | Tule sisään. (miehelle / naiselle) | H8
+Kof bel / beli. | Istu alas. (miehelle / naiselle) | H8
 
 #READING Esittely
 Selam. Simon y-behal. Ab Helsinki y-nebir. Adey Maria t-behal. Aboy Daniel y-behal. Klite ah'wat aloni.
@@ -1539,3 +1630,79 @@ word: ፋኑስ | Fanus | lamppu
 word: ፒሮ | Piro | kynä
 word: ፕላስቲክ | Plastik | muovi
 word: ፖሊስ | Polis | poliisi
+
+#CONVERSATION Class 7: nimi ja perhe | H7
+A: Men shimka? | Mikä sinun nimesi on?
+B: Samuel y-behal. | Nimeni on Samuel.
+A: Men shima adeka? | Mikä äitisi nimi on?
+B: Adey Maria tibehal. | Äitini nimi on Maria.
+A: Kindey ametka? | Minkä ikäinen olet?
+B: Wedi aserte amet eye. | Olen kymmenen vuotta vanha.
+
+#CONVERSATION Class 7: missä | H7
+A: Abey tinebir? | Missä asut?
+B: Ab Espoo ynebir. | Asun Espoossa.
+A: Abey iyu bet timhirtika? | Missä koulusi on?
+B: Ab Espoo alo. | Espoossa.
+A: Abey alo aboka? | Missä isäsi on?
+B: Ab geza alo. | Kotona.
+A: Abey alo mayey? | Missä vesi on?
+B: Ab kishine alo. | Keittiössä.
+
+#CONVERSATION Class 7: kuulumiset | H7
+A: Kemey aloka? | Mitä kuuluu?
+B: Ale-ku. Yekenqeley. | Voin hyvin. Kiitos.
+A: Kemey hadirka? | Hyvää huomenta!
+B: Dehan. | Hyvää (kunnossa).
+A: Kemey amsika? | Hyvää iltaa!
+B: Dehan. | Hyvää (kunnossa).
+A: Entay koynka? | Mikä hätänä?
+B: Kebdey hamime. | Vatsaani sattuu.
+
+#CONVERSATION Class 7: ruoka ja syntymäpäivä | H7
+A: Entay iyu qursi? | Mitä on aamiaiseksi?
+B: Shuro. Injera. | Shuroa. Injeraa.
+A: Misaḥ entay belika? | Mitä söit lounaaksi?
+B: Shuro. Injera. | Shuroa. Injeraa.
+A: Meas iyu melidi-ka? | Milloin on syntymäpäiväsi?
+B: Werhi gunbet. | Toukokuu.
+
+#CONVERSATION Handout 8: kuulumiset | H8
+A: Kemey alekha? | Mitä kuuluu?
+B: Tsubuq, yeqenyeley. Niskhakhe? | Oikein hyvin, kiitos. Entä sinä?
+A: Dehan alekhu. | Ei hassummin.
+
+#CONVERSATION Handout 8: tutustuminen | H8
+A: Men shimka? | Mikä sinun nimesi on?
+B: Samuel y-behal. | Nimeni on Samuel.
+A: Abey tinebir? | Missä asut?
+B: Ab Espoo ynebir. | Asun Espoossa.
+A: Tsubuq milalay. | Hauska tavata.
+B: Yeqenyeley. | Kiitos.
+
+#CONVERSATION Handout 8: kiitos | H8
+A: Yeqenyeley. | Kiitos.
+B: Genzebka. | Ole hyvä.
+
+#CONVERSATION Handout 8: kieli | H8
+A: Inglizinya tizareb do? | Puhutko englantia?
+B: Aytered'anin. | En ymmärrä.
+
+#CONVERSATION Handout 8: perhe | H8
+A: Abokha men yibhal? | Mikä isäsi nimi on?
+B: Aboy Daniel yibehal. | Isäni nimi on Daniel.
+A: Adekha men tibhal? | Mikä äitisi nimi on?
+B: Adey Maria tibehal. | Äitini nimi on Maria.
+
+#CONVERSATION Handout 8: vierailu | H8
+A: Ki'atu do? | Saanko tulla sisään?
+B: Ito. Kof bel. | Tule sisään. Istu alas.
+A: Yeqenyeley. | Kiitos.
+B: Temikha alekha? | Onko sinulla nälkä?
+A: Temiye. | Minulla on nälkä.
+
+#CONVERSATION Handout 8: vessa | H8
+A: Shiqaq abey iyu? | Missä vessa on?
+B: Inho! | Tässä se on!
+A: Yeqenyeley. | Kiitos.
+B: Genzebka. | Ole hyvä.
